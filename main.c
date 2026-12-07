@@ -8,7 +8,9 @@ int main(void)
     {
         printf("OK");
     }
-    else
+   
+    if (input >= 0 && input < 10)  /* code */
+    
     {
         printf("NG");
     }
