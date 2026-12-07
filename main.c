@@ -10,7 +10,6 @@ int main(void)
     }
    
     if (input >= 0 && input < 10)  /* code */
-    
     {
         printf("NG");
     }
